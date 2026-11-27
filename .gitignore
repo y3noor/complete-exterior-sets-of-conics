@@ -1,0 +1,12 @@
+/HANDOFF.md
+/challenge_3_*.zip
+/challenge_3.tex
+/challenge_3_v*.pdf
+
+/reproduce/**/__pycache__/
+/reproduce/extended/search
+/reproduce/extended/extended_results.json
+/reproduce/extended/field_audits.json
+/reproduce/solve_fast
+/reproduce/independent_checks.json
+/reproduce/replay-output/

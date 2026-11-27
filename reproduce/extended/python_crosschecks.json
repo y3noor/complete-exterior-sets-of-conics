@@ -1,0 +1,41 @@
+{
+  "source_sha256": "b7f1b22a5da31160f18f08abae81bacf790eecd242688e250c95ccbfe4d4427d",
+  "results": [
+    {
+      "q": 347,
+      "canonical_maps": 1,
+      "admissible_maps": 173,
+      "solution_sha256": "163f32e977aebcdeafa4408cbf2ec876be605c586d0f0d6cfb63d60475b96e05",
+      "reference_nodes": 304,
+      "cpp_solution_set_agrees": true,
+      "seconds": 2.124533
+    },
+    {
+      "q": 499,
+      "canonical_maps": 1,
+      "admissible_maps": 249,
+      "solution_sha256": "6756b5175d8dd901ebe1605ebae80257de92d7d621da3a6a437e71ff5307b71a",
+      "reference_nodes": 442,
+      "cpp_solution_set_agrees": true,
+      "seconds": 6.617131
+    },
+    {
+      "q": 1019,
+      "canonical_maps": 1,
+      "admissible_maps": 509,
+      "solution_sha256": "2faeab207a870773c72ed1a295a7fecdc3990e26ca3f75c668a21c18a068c74c",
+      "reference_nodes": 923,
+      "cpp_solution_set_agrees": true,
+      "seconds": 81.663112
+    },
+    {
+      "q": 1331,
+      "canonical_maps": 1,
+      "admissible_maps": 665,
+      "solution_sha256": "9610004afcb509cbb08b193e31dff2cd1a937ca064bbd742c61b7ab6590ad0e9",
+      "reference_nodes": 1214,
+      "cpp_solution_set_agrees": true,
+      "seconds": 181.768444
+    }
+  ]
+}

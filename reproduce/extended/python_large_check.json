@@ -1,0 +1,14 @@
+{
+  "source_sha256": "b7f1b22a5da31160f18f08abae81bacf790eecd242688e250c95ccbfe4d4427d",
+  "results": [
+    {
+      "q": 2187,
+      "canonical_maps": 1,
+      "admissible_maps": 1093,
+      "solution_sha256": "d816fad54fb4c428b0391341e37a2ea3d8cbddca183520f1e22ea746ee426879",
+      "reference_nodes": 2031,
+      "cpp_solution_set_agrees": true,
+      "seconds": 386.760286
+    }
+  ]
+}

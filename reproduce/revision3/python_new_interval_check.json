@@ -1,0 +1,19 @@
+{
+  "source_sha256": {
+    "revision3/check_boundary.py": "8f5277470aedb5db4b9cafd1beccb8cba9b9dac99e1663a2f740e667f539cdc6",
+    "extended/verify_python.py": "b7f1b22a5da31160f18f08abae81bacf790eecd242688e250c95ccbfe4d4427d",
+    "extended/run.py": "a7f4abeef13ad5cc74f6b2ea1a5c8ce20dba17f8e8cd55a7f131220c46d80ba0",
+    "solve.py": "6c076a274c5b7ff09b6dd7343b3e5147406353db283daa7ea70dcdf939ada7ab"
+  },
+  "results": [
+    {
+      "q": 2011,
+      "canonical_maps": 1,
+      "admissible_maps": 1005,
+      "solution_sha256": "ba020e55449d5024b5db05056e11c7164e5128cdec4359f496e510ac152c2f20",
+      "reference_nodes": 1871,
+      "cpp_solution_set_agrees": true,
+      "seconds": 326.544787
+    }
+  ]
+}
